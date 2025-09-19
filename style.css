@@ -1,0 +1,42 @@
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #d1d5db;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #111827, #1f2937);
+        }
+        .section-padding {
+            padding: 5rem 1rem;
+        }
+        .skill-icon {
+            transition: transform 0.3s ease;
+        }
+        .skill-icon:hover {
+            transform: scale(1.1);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .glow {
+            text-shadow: 0 0 20px rgba(6, 182, 212, 0.7);
+        }
+        .card-bg {
+            background-color: #111827;
+        }
+        .accent-color {
+            color: #06b6d4;
+        }
+        .accent-bg {
+            background-color: #06b6d4;
+        }
+        .hover-accent:hover {
+            background-color: #0891b2;
+        }
+        .bg-section-alt {
+            background-color: #111827;
+        }
